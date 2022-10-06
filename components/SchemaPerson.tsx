@@ -34,7 +34,7 @@ export const SchemaPerson: React.FC<Props> = ({
           "@type": "PostalAddress",
           "addressLocality": "${address}",
           "addressRegion": "${region}",
-          "postalCode": "${postalCode}",
+          "postalCode": "${postalCode}"
         },
         "gender": "${gender}",
         "email": "mailto:${email}",
