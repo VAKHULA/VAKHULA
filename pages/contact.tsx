@@ -5,26 +5,25 @@ import * as matter from 'gray-matter'
 import { ContactForm } from '../components/ContactForm'
 
 // @ts-ignore
-import pageData from '../_content/contact.md'
+import appData from '../_content/app.md'
 
 type Props = {
   data: {
-    title: string
+    email: string
   }
-  content: string
 }
 
 const ContactPage: NextPage<Props> = (props) => {
-  return <ContactForm title={props.data.title} content={props.content} />
+  return <ContactForm email={props.data.email} />
 }
 
 export default ContactPage
 
 export async function getServerSideProps() {
   // @ts-ignore
-  const { data, content } = matter(pageData)
+  const { data } = matter(appData)
 
   return Promise.resolve({
-    props: { data, content },
+    props: { data },
   })
 }

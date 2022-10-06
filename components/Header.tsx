@@ -1,31 +1,48 @@
+import React from 'react'
 import { Icon } from '../components/Icons'
 import { Button } from '../components/Button'
 
-export const Header = () => (
+interface Props {
+  title: string
+  subtitle: string
+  cv: string
+  github: string
+  linkedin: string
+  img: string
+}
+
+export const Header: React.FC<Props> = ({
+  title,
+  subtitle,
+  cv,
+  github,
+  linkedin,
+  img,
+}) => (
   <>
     <header className="header">
       <div className="header-content">
         <div className="header-photo">
-          <img src="img/main_photo.jpg" alt="Alex Smith" />
+          <img src={img} alt={title} />
         </div>
         <div className="header-titles">
-          <h2>VAKHULA</h2>
-          <h4>Frontend Developer</h4>
+          <h2>{title}</h2>
+          <h4>{subtitle}</h4>
         </div>
       </div>
       <div className="header-buttons">
-        <Button type="primary" href="#" target="_blank">
+        <Button type="primary" href={cv} target="_blank">
           Download CV
         </Button>
         <div className="social-links">
           <ul>
             <li>
-              <Button type="icon" href="#">
+              <Button type="icon" href={github} target="_blank">
                 <Icon name="github" />
               </Button>
             </li>
             <li>
-              <Button type="icon" href="#">
+              <Button type="icon" href={linkedin} target="_blank">
                 <Icon name="linkedin" />
               </Button>
             </li>

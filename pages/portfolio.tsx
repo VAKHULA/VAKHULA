@@ -15,7 +15,7 @@ type Props = {
 }
 
 const PortfolioPage: NextPage<Props> = (props) => {
-  return <Portfolio title={props.data.title} content={props.content} />
+  return <Portfolio content={props.content} />
 }
 
 export default PortfolioPage

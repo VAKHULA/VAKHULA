@@ -1,4 +1,28 @@
-export const SchemaPerson = () => (
+import React from 'react'
+interface Props {
+  address: string
+  region: string
+  postalCode: string
+  gender: string
+  email: string
+  image: string
+  jobTitle: string
+  name: string
+  telephone: string
+  url: string
+}
+export const SchemaPerson: React.FC<Props> = ({
+  address,
+  region,
+  postalCode,
+  gender,
+  email,
+  image,
+  jobTitle,
+  name,
+  telephone,
+  url,
+}) => (
   <script
     type="application/ld+json"
     dangerouslySetInnerHTML={{
@@ -8,17 +32,17 @@ export const SchemaPerson = () => (
         "@type": "Person",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Lviv",
-          "addressRegion": "UA",
-          "postalCode": "79000",
+          "addressLocality": "${address}",
+          "addressRegion": "${region}",
+          "postalCode": "${postalCode}",
         },
-        "gender": "Male",
-        "email": "mailto:andrii.vakhula@gmail.com",
-        "image": "public/img/main_photo.jpg",
-        "jobTitle": "Frontend Developer",
-        "name": "Andrii Vakhula",
-        "telephone": "+38 (063) 48-53-855",
-        "url": "https://vakhula.dev"
+        "gender": "${gender}",
+        "email": "mailto:${email}",
+        "image": "${image}",
+        "jobTitle": "${jobTitle}",
+        "name": "${name}",
+        "telephone": "${telephone}",
+        "url": "${url}"
       }
     `,
     }}

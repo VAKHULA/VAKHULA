@@ -4,45 +4,46 @@ import { useForm, ValidationError } from '@formspree/react'
 import { Heading } from './Heading'
 
 interface Props {
-  title: string
-  content: string
+  email: string
 }
 
-export const ContactForm: React.FC<Props> = ({ title }) => {
+export const ContactForm: React.FC<Props> = ({ email }) => {
   const [state, handleSubmit] = useForm('meqdkaqy')
-  if (state.succeeded) {
-    return <div>Thank you for signing up!</div>
-  }
 
   return (
     <div className="wrapper">
-      <Heading title={title} />
-      <p>
-        get in touch with{' '}
-        <a href="mailto:andrii.vakhula@gmail.com" target="_blank">
-          andrii.vakhula@gmail.com
-        </a>
-        <br /> or use form below
-      </p>
-      <form onSubmit={handleSubmit}>
-        <label htmlFor="email"></label>
-        <input
-          id="email"
-          type="email"
-          name="email"
-          placeholder="Your email to answer"
-        />
-        <textarea
-          id="text"
-          name="text"
-          rows={5}
-          placeholder="Your message"
-        ></textarea>
-        <button type="submit" disabled={state.submitting}>
-          Send
-        </button>
-      </form>
-
+      <Heading title="Contact" />
+      {state.succeeded ? (
+        <div>Thank you for signing up!</div>
+      ) : (
+        <>
+          <p>
+            get in touch with{' '}
+            <a href={`mailto:${email}`} target="_blank">
+              {email}
+            </a>
+            <br /> or use form below
+          </p>
+          <form onSubmit={handleSubmit}>
+            <label htmlFor="email"></label>
+            <input
+              id="email"
+              type="email"
+              name="email"
+              placeholder="Your email to answer"
+            />
+            <textarea
+              id="text"
+              name="text"
+              rows={5}
+              placeholder="Your message"
+            ></textarea>
+            <button type="submit" disabled={state.submitting}>
+              Send
+            </button>
+          </form>
+        </>
+      )}
       <style jsx>{`
         .wrapper {
           display: flex;

@@ -4,13 +4,12 @@ import { Markdown } from './Markdown'
 import { Heading } from './Heading'
 
 interface Props {
-  title: string
   content: string
 }
 
-export const Portfolio: React.FC<Props> = ({ title, content }) => (
+export const Portfolio: React.FC<Props> = ({ content }) => (
   <div className="wrapper">
-    <Heading title={title} />
+    <Heading title="Portfolio" />
     <Markdown>{content}</Markdown>
     <style jsx>{`
       .wrapper {

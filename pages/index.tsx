@@ -5,26 +5,24 @@ import * as matter from 'gray-matter'
 import { TitleCard } from '../components/TitleCard'
 
 // @ts-ignore
-import pageData from '../_content/index.md'
+import appData from '../_content/app.md'
 
 type Props = {
   data: {
-    fullName: string
+    name: string
     position: string
   }
 }
 
 const IndexPage: NextPage<Props> = (props) => {
-  return (
-    <TitleCard title={props.data.fullName} subtitle={props.data.position} />
-  )
+  return <TitleCard title={props.data.name} subtitle={props.data.position} />
 }
 
 export default IndexPage
 
 export async function getServerSideProps() {
   // @ts-ignore
-  const { data } = matter(pageData)
+  const { data } = matter(appData)
 
   return Promise.resolve({
     props: { data },

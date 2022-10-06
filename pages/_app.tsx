@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import type { AppProps } from 'next/app'
 import Head from 'next/head'
+import * as matter from 'gray-matter'
 
 import { IcoSprite } from '../components/Icons'
 import { Page } from '../components/Page'
@@ -22,12 +23,29 @@ import {
   useTrackPreview,
 } from '../components/GoogleAnalytics'
 import { logEasterEgg } from '../utils/logEasterEgg'
+import appData from '../_content/app.md'
 
 import '../styles/main.scss'
 
 export const reportWebVitals = reporter
 
+// firstName: Andrii
+// lastNmae: Vakhula
+// name: Andrii Vakhula
+// position: Frontend Developer
+// age: 32
+// residence: UA
+// address: Ukraine, Lviv
+// email: andrii.vakhula@gmail.com
+// phone: +380 63 48 53 855
+// github: https://github.com/VAKHULA
+// linkedin: https://www.linkedin.com/in/andrii-vakhula-731b0b14b
+// cv: https://drive.google.com/file/d/1qBBriitpHfY5WEzfrg80WoaoP4VS5xMM/view
+
 export default function App({ Component, pageProps }: AppProps) {
+  const { ...restProps } = pageProps
+  const { data: app } = matter(appData)
+
   useWebVitals()
   useTrackPreview()
 
@@ -35,27 +53,47 @@ export default function App({ Component, pageProps }: AppProps) {
     logEasterEgg()
   }, [])
 
+  console.log(app.lastNmae)
   return (
     <Main>
       <Head>
         <MetaTags
-          title="Next.js Blog Starter Kit"
-          description="Clone and deploy your own Next.js portfolio in minutes."
-          image="https://assets.vercel.com/image/upload/q_auto/front/vercel/dps.png"
+          name={app.lastNmae}
+          title={app.name}
+          description={`${app.name}, ${app.position}`}
+          image={app.img}
         />
-        <SchemaPerson />
+        <SchemaPerson
+          address={app.address}
+          region={app.region}
+          postalCode={app.postal}
+          gender={app.gender}
+          email={app.email}
+          image={app.img}
+          jobTitle={app.position}
+          name={app.name}
+          telephone={app.phone}
+          url={app.site}
+        />
       </Head>
       <IcoSprite />
       <GoogleAnalytics />
       <Background />
       <Page>
-        <Header />
+        <Header
+          title={app.firstName}
+          subtitle={app.position}
+          cv={app.cv}
+          github={app.github}
+          linkedin={app.linkedin}
+          img={app.img}
+        />
         <ThemeSwitcher />
         <NavBar />
         <PageContent>
           <PageTransition>
             <Section>
-              <Component {...pageProps} />
+              <Component {...restProps} />
             </Section>
           </PageTransition>
         </PageContent>
