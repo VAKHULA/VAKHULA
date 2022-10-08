@@ -16,4 +16,6 @@ github: https://github.com/VAKHULA
 linkedin: https://www.linkedin.com/in/andrii-vakhula-731b0b14b
 cv: https://drive.google.com/file/d/1qBBriitpHfY5WEzfrg80WoaoP4VS5xMM/view
 img: https://vakhula.dev/img/main_photo.jpg
+alumniOf: Ivan Franko National University of Lviv
+alternatePosition: Chemistry
 ---

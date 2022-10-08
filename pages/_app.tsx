@@ -74,6 +74,8 @@ export default function App({ Component, pageProps }: AppProps) {
           name={app.name}
           telephone={app.phone}
           url={app.site}
+          alumniOf={app.alumniOf}
+          alternatePosition={app.alternatePosition}
         />
       </Head>
       <IcoSprite />
