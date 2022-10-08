@@ -1,6 +1,6 @@
 import React from 'react'
-import { Person } from "schema-dts";
-import { jsonLdScriptProps } from "react-schemaorg";
+import { Person } from 'schema-dts'
+import { jsonLdScriptProps } from 'react-schemaorg'
 
 interface Props {
   address: string
@@ -32,8 +32,8 @@ export const SchemaPerson: React.FC<Props> = ({
 }) => (
   <script
     {...jsonLdScriptProps<Person>({
-      "@context": "https://schema.org",
-      "@type": "Person",
+      '@context': 'https://schema.org',
+      '@type': 'Person',
       name: name,
       gender: gender,
       email: `mailto:${email}`,
@@ -43,11 +43,11 @@ export const SchemaPerson: React.FC<Props> = ({
       jobTitle: jobTitle,
       knowsAbout: [jobTitle, alternatePosition],
       alumniOf: {
-        "@type": "CollegeOrUniversity",
+        '@type': 'CollegeOrUniversity',
         name: [alumniOf],
       },
       address: {
-        "@type": "PostalAddress",
+        '@type': 'PostalAddress',
         addressLocality: address,
         addressRegion: region,
         postalCode: postalCode,

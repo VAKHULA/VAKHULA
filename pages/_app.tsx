@@ -84,14 +84,12 @@ export default function App({ Component, pageProps }: AppProps) {
           <PageTransition>
             <Section>
               <Component {...restProps} />
-              
             </Section>
           </PageTransition>
-          <Progress/>
+          <Progress />
         </PageContent>
       </Page>
       <DotCursor />
-      
     </Main>
   )
 }
