@@ -16,6 +16,7 @@ import { DotCursor } from '../components/DotCursor'
 import { SchemaPerson } from '../components/SchemaPerson'
 import { Section } from '../components/Section'
 import { PageContent } from '../components/PageContent'
+import { Progress } from '../components/Progress'
 import {
   GoogleAnalytics,
   reportWebVitals as reporter,
@@ -28,19 +29,6 @@ import appData from '../_content/app.md'
 import '../styles/main.scss'
 
 export const reportWebVitals = reporter
-
-// firstName: Andrii
-// lastNmae: Vakhula
-// name: Andrii Vakhula
-// position: Frontend Developer
-// age: 32
-// residence: UA
-// address: Ukraine, Lviv
-// email: andrii.vakhula@gmail.com
-// phone: +380 63 48 53 855
-// github: https://github.com/VAKHULA
-// linkedin: https://www.linkedin.com/in/andrii-vakhula-731b0b14b
-// cv: https://drive.google.com/file/d/1qBBriitpHfY5WEzfrg80WoaoP4VS5xMM/view
 
 export default function App({ Component, pageProps }: AppProps) {
   const { ...restProps } = pageProps
@@ -96,11 +84,14 @@ export default function App({ Component, pageProps }: AppProps) {
           <PageTransition>
             <Section>
               <Component {...restProps} />
+              
             </Section>
           </PageTransition>
+          <Progress/>
         </PageContent>
       </Page>
       <DotCursor />
+      
     </Main>
   )
 }

@@ -15,6 +15,7 @@ export const Background = () => (
         background-repeat: no-repeat;
         z-index: -1;
         background-image: url('/img/main_bg.png');
+        mix-blend-mode: plus-lighter;
       }
     `}</style>
   </>
