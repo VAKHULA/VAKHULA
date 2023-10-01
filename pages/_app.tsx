@@ -71,7 +71,7 @@ export default function App({ Component, pageProps }: AppProps) {
       <Background />
       <Page>
         <Header
-          title={app.firstName}
+          title={app.name}
           subtitle={app.position}
           cv={app.cv}
           github={app.github}

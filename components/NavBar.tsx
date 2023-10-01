@@ -79,6 +79,7 @@ export const NavBar: React.FC<Props> = () => (
         color: var(--text-color);
         padding: 0 0.5rem;
         transition: all 0.3s ease-in-out;
+        height: 2.3rem;
       }
       .nav-item:first-child {
         padding-left: 0.7rem;

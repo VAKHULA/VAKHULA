@@ -82,7 +82,7 @@ export const IcoSprite = () => (
     </svg>
     <style jsx global>{`
       .icon {
-        display: inline-block;
+        display: block;
         width: 1.2em;
         height: 1.2em;
         stroke-width: 0;

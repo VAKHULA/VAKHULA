@@ -117,14 +117,6 @@ export const DotCursor = () => {
     <>
       <div className="cursor-dot-outline" />
       <div className="cursor-dot" />
-      <style jsx global>{`
-        html,
-        html *,
-        body,
-        body * {
-          cursor: none;
-        }
-      `}</style>
       <style jsx>{`
         .cursor-dot,
         .cursor-dot-outline {
@@ -137,15 +129,10 @@ export const DotCursor = () => {
           transition: transform 0.3s ease-in-out;
           z-index: 999;
         }
-        .cursor-dot {
-          width: 8px;
-          height: 8px;
-          background-color: rgb(50, 168, 82);
-        }
         .cursor-dot-outline {
           width: 40px;
           height: 40px;
-          border: 0.15rem solid rgb(50, 168, 82);
+          border: 0.1rem solid rgb(50, 168, 82);
         }
       `}</style>
     </>

@@ -16,14 +16,14 @@ const Page: React.FC<Props> = ({ children }) => (
         backface-visibility: hidden;
         display: flex;
         flex-direction: column;
-        height: 33.7rem;
-        width: 21.25rem;
+        height: 34.7rem;
+        width: 25.25rem;
       }
       @media screen and (orientation: landscape) {
         .page {
           flex-direction: row;
           width: 33.7rem;
-          height: 21.25rem;
+          height: 24.25rem;
         }
       }
     `}</style>

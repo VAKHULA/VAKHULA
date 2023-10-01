@@ -51,6 +51,7 @@ export const ThemeSwitcher = () => {
 
           --content-background-color: var(--background-2);
           --card-background: var(--background-1);
+          --background-image-color: ${isDark ? '#fff' : '#0b7080'}
         }
       `}</style>
       <style jsx>{`
@@ -64,6 +65,7 @@ export const ThemeSwitcher = () => {
           z-index: 98;
           list-style: none;
           box-shadow: 0 0 3rem -0.5rem rgba(0, 0, 0, 0.15);
+          height: 2.3rem;
         }
         @media screen and (orientation: landscape) {
           .switch-nav {
