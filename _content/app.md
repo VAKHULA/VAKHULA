@@ -9,8 +9,8 @@ residence: UA
 address: Lviv
 region: Ukraine
 postal: 79000
-email: andrii.vakhula@gmail.com
-phone: +380 63 48 53 855
+email: vakhula.dev@gmail.com
+# phone: +380 63 48 53 855
 site: vakhula.dev
 github: https://github.com/VAKHULA
 linkedin: https://www.linkedin.com/in/andrii-vakhula-731b0b14b

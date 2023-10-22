@@ -6,7 +6,7 @@ Front-End Developer with a ability to collaborate effectively with team. Enjoy w
 
 ### Experience
 
-Frontend Developer - **elopage GmbH** · Nov 2021 - Present (1 yr)
+Frontend Developer - **elopage GmbH** · Nov 2021 - Present (2 yrs)
 
 Web Software Developer - **Scimus** · Jan 2018 - Oct 2021 (3 yrs 10 mos)
 
