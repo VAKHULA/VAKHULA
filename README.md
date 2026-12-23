@@ -4,9 +4,11 @@
 - 💞️ I’m looking to collaborate on public projects
 - 📫 andrii.vakhula@gmail.com
 
-<iframe style='height:300px; width:300px;' src='https://vakhula.github.io/tree'></iframe>
-
-[![GitHub](https://vakhula.github.io/tree)]([[[https://vakhula.github.io/tree](https://raw.githubusercontent.com/VAKHULA/tree/main/preview.jpg)](https://github.com/VAKHULA/tree/raw/main/preview.jpg)](https://vakhula.github.io/tree))
+<p align="center">
+  <a href="https://vakhula.github.io/tree/">
+    <img src="./tree.webp" alt="Drone tree: open the interactive version" width="100%">
+  </a>
+</p>
 
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=VAKHULA)](https://github.com/anuraghazra/github-readme-stats)
 
