@@ -5,6 +5,7 @@
 - 📫 andrii.vakhula@gmail.com
 
 <iframe style='height:300px; width:300px;' src='https://vakhula.github.io/tree'></iframe>
+[![GitHub](https://vakhula.github.io/tree)]([https://github.com/anuraghazra/github-readme-stats](https://vakhula.github.io/tree))
 
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=VAKHULA)](https://github.com/anuraghazra/github-readme-stats)
 
