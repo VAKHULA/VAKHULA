@@ -6,7 +6,7 @@
 
 <iframe style='height:300px; width:300px;' src='https://vakhula.github.io/tree'></iframe>
 
-[![GitHub](https://vakhula.github.io/tree)]([[https://vakhula.github.io/tree](https://github.com/VAKHULA/tree/raw/main/preview.jpg)](https://vakhula.github.io/tree))
+[![GitHub](https://vakhula.github.io/tree)]([[[https://vakhula.github.io/tree](https://raw.githubusercontent.com/VAKHULA/tree/main/preview.jpg)](https://github.com/VAKHULA/tree/raw/main/preview.jpg)](https://vakhula.github.io/tree))
 
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=VAKHULA)](https://github.com/anuraghazra/github-readme-stats)
 
