@@ -9,3 +9,9 @@
     <img src="./tree.webp" alt="Drone tree: open the interactive version" width="100%">
   </a>
 </p>
+
+<p align="center">
+  <a href="https://vakhula.github.io/fish/">
+    <img src="./fish.svg" alt="School of ring fish: open the interactive version" width="100%">
+  </a>
+</p>
