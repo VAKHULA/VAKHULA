@@ -5,19 +5,22 @@
 - 📫 andrii.vakhula@gmail.com
 
 <p align="center">
-  <a href="https://vakhula.github.io/tree/">
-    <img src="./tree.webp" alt="Drone tree: open the interactive version" width="100%">
+  <a href="https://vakhula.github.io/drone-tree/">
+    <picture>
+      <source srcset="./tree.avif" type="image/avif">
+      <img src="./tree.jpg" alt="Drone tree: open the interactive version" width="100%">
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://vakhula.github.io/fish/">
+  <a href="https://vakhula.github.io/fish-school/">
     <img src="./fish.svg" alt="School of ring fish: open the interactive version" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/VAKHULA/gold">
+  <a href="https://github.com/VAKHULA/gold-dust">
     <picture>
       <source srcset="./gold.avif" type="image/avif">
       <img src="./gold.jpg" alt="Golden Wind, pictures made of gold dust: open the project" width="100%">
