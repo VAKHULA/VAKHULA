@@ -1,9 +1,0 @@
-# *
-User-agent: *
-Allow: /
-
-# Host
-Host: https://vakhula.dev
-
-# Sitemaps
-Sitemap: https://vakhula.dev/sitemap.xml
