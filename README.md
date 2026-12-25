@@ -15,3 +15,12 @@
     <img src="./fish.svg" alt="School of ring fish: open the interactive version" width="100%">
   </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/VAKHULA/gold">
+    <picture>
+      <source srcset="./gold.avif" type="image/avif">
+      <img src="./gold.jpg" alt="Golden Wind, pictures made of gold dust: open the project" width="100%">
+    </picture>
+  </a>
+</p>
