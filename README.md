@@ -4,20 +4,26 @@
 - 💞️ I’m looking to collaborate on public projects
 - 📫 andrii.vakhula@gmail.com
 
-<p align="center">
-  <a href="https://vakhula.github.io/drone-tree/">
-    <img src="https://github.com/VAKHULA/drone-tree/raw/main/tree.webp" alt="Drone tree: open the interactive version" width="100%">
-  </a>
-</p>
+### Drone tree
 
-<p align="center">
-  <a href="https://vakhula.github.io/fish-school/">
-    <img src="https://github.com/VAKHULA/fish-school/raw/main/fish.webp" alt="School of ring fish: open the interactive version" width="100%">
-  </a>
-</p>
+A tree of drones that lights up from the roots. Three.js. [Live preview](https://vakhula.github.io/drone-tree/) · [Code](https://github.com/VAKHULA/drone-tree)
 
-<p align="center">
-  <a href="https://vakhula.github.io/gold-dust/">
-    <img src="https://github.com/VAKHULA/gold-dust/raw/main/gold.webp" alt="Golden Wind, pictures made of gold dust: open the live version" width="100%">
-  </a>
-</p>
+<picture>
+  <img src="https://github.com/VAKHULA/drone-tree/raw/main/tree.webp" alt="Lights climb a tree from the roots to a rainbow crown" width="100%">
+</picture>
+
+### Fish school
+
+Ring fish that swim to your click. Canvas, no libraries. [Live preview](https://vakhula.github.io/fish-school/) · [Code](https://github.com/VAKHULA/fish-school)
+
+<picture>
+  <img src="https://github.com/VAKHULA/fish-school/raw/main/fish.webp" alt="Fish made of rings swim around and gather at a click" width="100%">
+</picture>
+
+### Gold dust
+
+Pictures made of gold dust. WebGL2, no libraries. [Live preview](https://vakhula.github.io/gold-dust/) · [Code](https://github.com/VAKHULA/gold-dust)
+
+<picture>
+  <img src="https://github.com/VAKHULA/gold-dust/raw/main/gold.webp" alt="The words Gold Rush turn into dust, and the dust builds a world map" width="100%">
+</picture>
