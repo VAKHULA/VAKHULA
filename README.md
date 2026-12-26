@@ -27,3 +27,11 @@ Pictures made of gold dust. WebGL2, no libraries. [Live preview](https://vakhula
 <picture>
   <img src="https://github.com/VAKHULA/gold-dust/raw/main/gold.webp" alt="The words Gold Rush turn into dust, and the dust builds a world map" width="100%">
 </picture>
+
+### Library of Babel
+
+Every possible page of 3,200 characters, after Borges. JavaScript, no libraries. [Live preview](https://vakhula.github.io/library-of-babel/) · [Code](https://github.com/VAKHULA/library-of-babel)
+
+<picture>
+  <img src="https://github.com/VAKHULA/library-of-babel/raw/main/library.webp" alt="A typed sentence is found on its page, then random pages open one after another" width="100%">
+</picture>
