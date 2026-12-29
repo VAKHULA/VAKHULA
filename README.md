@@ -43,3 +43,11 @@ A click effect for any web page: ripples that bend the content and split its col
 <picture>
   <img src="https://github.com/VAKHULA/shockwave/raw/main/wave.webp" alt="Clicks send ripples across a demo page, bending it and splitting its colours" width="100%">
 </picture>
+
+### Shopping cart animation
+
+Plants that fly into the shopping cart when you click them. JavaScript, no libraries. [Live preview](https://vakhula.github.io/shopping-cart-animation/) · [Code](https://github.com/VAKHULA/shopping-cart-animation)
+
+<picture>
+  <img src="https://github.com/VAKHULA/shopping-cart-animation/raw/main/cart.webp" alt="Clicked plants fly into the shopping cart, then the cart is emptied" width="100%">
+</picture>
