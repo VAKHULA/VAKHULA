@@ -38,8 +38,8 @@ Every possible page of 3,200 characters, after Borges. JavaScript, no libraries.
 
 ### Shockwave
 
-A page that ripples from every click. WebGL2 and html2canvas. [Live preview](https://vakhula.github.io/shockwave/) · [Code](https://github.com/VAKHULA/shockwave)
+A click effect for any web page: ripples that bend the content and split its colours. WebGL2 and html2canvas. [Live preview](https://vakhula.github.io/shockwave/) · [Code](https://github.com/VAKHULA/shockwave)
 
 <picture>
-  <img src="https://github.com/VAKHULA/shockwave/raw/main/wave.webp" alt="Clicks send ripples across a landing page, bending it and splitting its colours" width="100%">
+  <img src="https://github.com/VAKHULA/shockwave/raw/main/wave.webp" alt="Clicks send ripples across a demo page, bending it and splitting its colours" width="100%">
 </picture>
