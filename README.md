@@ -20,6 +20,14 @@ A 3D butterfly that flies between sections as you scroll. Three.js. [Live previe
   <img src="https://github.com/VAKHULA/butterfly/raw/main/butterfly.webp" alt="A blue butterfly flies between sections of a jungle page as it scrolls" width="100%">
 </picture>
 
+### Butterfly shadows
+
+Single wings on a wall that two coloured lights turn into butterflies. Three.js. [Live preview](https://vakhula.github.io/butterfly-shadows/) · [Code](https://github.com/VAKHULA/butterfly-shadows)
+
+<picture>
+  <img src="https://github.com/VAKHULA/butterfly-shadows/raw/main/shadows.webp" alt="A bulb swings in front of a wall, and amber and blue shadows of single wings move like butterflies" width="100%">
+</picture>
+
 ### Fish school
 
 Ring fish that swim to your click. Canvas, no libraries. [Live preview](https://vakhula.github.io/fish-school/) · [Code](https://github.com/VAKHULA/fish-school)
