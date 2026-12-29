@@ -35,3 +35,11 @@ Every possible page of 3,200 characters, after Borges. JavaScript, no libraries.
 <picture>
   <img src="https://github.com/VAKHULA/library-of-babel/raw/main/library.webp" alt="A typed sentence is found on its page, then random pages open one after another" width="100%">
 </picture>
+
+### Shockwave
+
+A page that ripples from every click. WebGL2 and html2canvas. [Live preview](https://vakhula.github.io/shockwave/) · [Code](https://github.com/VAKHULA/shockwave)
+
+<picture>
+  <img src="https://github.com/VAKHULA/shockwave/raw/main/wave.webp" alt="Clicks send ripples across a landing page, bending it and splitting its colours" width="100%">
+</picture>
