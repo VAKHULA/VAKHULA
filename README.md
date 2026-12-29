@@ -52,6 +52,14 @@ A clock made of 144 small clocks. JavaScript, no libraries. [Live preview](https
   <img src="https://github.com/VAKHULA/clock/raw/main/clock.webp" alt="Small round clocks turn their hands, and the time changes from 12:59:59 to 13:00:00" width="100%">
 </picture>
 
+### Game of Life
+
+Conway's Game of Life with 16 figures to try. Canvas, no libraries. [Live preview](https://vakhula.github.io/conwayGame/) · [Code](https://github.com/VAKHULA/conwayGame)
+
+<picture>
+  <img src="https://github.com/VAKHULA/conwayGame/raw/main/life.webp" alt="The Gosper glider gun fires gliders across a dark field of dots" width="100%">
+</picture>
+
 ### Library of Babel
 
 Every possible page of 3,200 characters, after Borges. JavaScript, no libraries. [Live preview](https://vakhula.github.io/library-of-babel/) · [Code](https://github.com/VAKHULA/library-of-babel)
