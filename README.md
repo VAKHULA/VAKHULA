@@ -12,6 +12,14 @@ A tree of drones that lights up from the roots. Three.js. [Live preview](https:/
   <img src="https://github.com/VAKHULA/drone-tree/raw/main/tree.webp" alt="Lights climb a tree from the roots to a rainbow crown" width="100%">
 </picture>
 
+### Butterfly
+
+A 3D butterfly that flies between sections as you scroll. Three.js. [Live preview](https://vakhula.github.io/butterfly/) · [Code](https://github.com/VAKHULA/butterfly)
+
+<picture>
+  <img src="https://github.com/VAKHULA/butterfly/raw/main/butterfly.webp" alt="A blue butterfly flies between sections of a jungle page as it scrolls" width="100%">
+</picture>
+
 ### Fish school
 
 Ring fish that swim to your click. Canvas, no libraries. [Live preview](https://vakhula.github.io/fish-school/) · [Code](https://github.com/VAKHULA/fish-school)
