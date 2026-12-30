@@ -44,6 +44,14 @@ Pictures made of gold dust. WebGL2, no libraries. [Live preview](https://vakhula
   <img src="https://github.com/VAKHULA/gold-dust/raw/main/gold.webp" alt="The words Gold Rush turn into dust, and the dust builds a world map" width="100%">
 </picture>
 
+### Bayer dithering
+
+Your camera in black and white dots, live. WebGL2, no libraries. [Live preview](https://vakhula.github.io/bayer-dithering/) · [Code](https://github.com/VAKHULA/bayer-dithering)
+
+<picture>
+  <img src="https://github.com/VAKHULA/bayer-dithering/raw/main/dither.webp" alt="A ball made of black and white dots: the light goes around it while the dots grow and the contrast changes" width="100%">
+</picture>
+
 ### Clock
 
 A clock made of 144 small clocks. JavaScript, no libraries. [Live preview](https://vakhula.github.io/clock/) · [Code](https://github.com/VAKHULA/clock)
