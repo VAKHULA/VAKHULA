@@ -46,10 +46,10 @@ Pictures made of gold dust. WebGL2, no libraries. [Live preview](https://vakhula
 
 ### Bayer dithering
 
-Your camera in black and white dots, live. WebGL2, no libraries. [Live preview](https://vakhula.github.io/bayer-dithering/) · [Code](https://github.com/VAKHULA/bayer-dithering)
+Your camera in black and white dots, live. WebGL2, no libraries. [Live preview](https://vakhula.github.io/webcam-bayer-dithering/) · [Code](https://github.com/VAKHULA/webcam-bayer-dithering)
 
 <picture>
-  <img src="https://github.com/VAKHULA/bayer-dithering/raw/main/dither.webp" alt="A ball made of black and white dots: the light goes around it while the dots grow and the contrast changes" width="100%">
+  <img src="https://github.com/VAKHULA/webcam-bayer-dithering/raw/main/dither.webp" alt="A ball made of black and white dots: the light goes around it while the dots grow and the contrast changes" width="100%">
 </picture>
 
 ### Clock
