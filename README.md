@@ -46,18 +46,18 @@ Pictures made of gold dust. WebGL2, no libraries. [Live preview](https://vakhula
 
 ### Clock
 
-A clock made of 144 small clocks. JavaScript, no libraries. [Live preview](https://vakhula.github.io/clock/) · [Code](https://github.com/VAKHULA/clock)
+A clock made of 144 small clocks. JavaScript, no libraries. [Live preview](https://vakhula.github.io/clock-of-clocks/) · [Code](https://github.com/VAKHULA/clock-of-clocks)
 
 <picture>
-  <img src="https://github.com/VAKHULA/clock/raw/main/clock.webp" alt="Small round clocks turn their hands, and the time changes from 12:59:59 to 13:00:00" width="100%">
+  <img src="https://github.com/VAKHULA/clock-of-clocks/raw/main/clock.webp" alt="Small round clocks turn their hands, and the time changes from 12:59:59 to 13:00:00" width="100%">
 </picture>
 
 ### Game of Life
 
-Conway's Game of Life with 16 figures to try. Canvas, no libraries. [Live preview](https://vakhula.github.io/conwayGame/) · [Code](https://github.com/VAKHULA/conwayGame)
+Conway's Game of Life with 16 figures to try. Canvas, no libraries. [Live preview](https://vakhula.github.io/conway-game-of-life/) · [Code](https://github.com/VAKHULA/conway-game-of-life)
 
 <picture>
-  <img src="https://github.com/VAKHULA/conwayGame/raw/main/life.webp" alt="The Gosper glider gun fires gliders across a dark field of dots" width="100%">
+  <img src="https://github.com/VAKHULA/conway-game-of-life/raw/main/life.webp" alt="The Gosper glider gun fires gliders across a dark field of dots" width="100%">
 </picture>
 
 ### Library of Babel
@@ -70,10 +70,10 @@ Every possible page of 3,200 characters, after Borges. JavaScript, no libraries.
 
 ### Shockwave
 
-A click effect for any web page: ripples that bend the content and split its colours. WebGL2 and html2canvas. [Live preview](https://vakhula.github.io/shockwave/) · [Code](https://github.com/VAKHULA/shockwave)
+A click effect for any web page: ripples that bend the content and split its colours. WebGL2 and html2canvas. [Live preview](https://vakhula.github.io/shockwave-click-effect/) · [Code](https://github.com/VAKHULA/shockwave-click-effect)
 
 <picture>
-  <img src="https://github.com/VAKHULA/shockwave/raw/main/wave.webp" alt="Clicks send ripples across a demo page, bending it and splitting its colours" width="100%">
+  <img src="https://github.com/VAKHULA/shockwave-click-effect/raw/main/wave.webp" alt="Clicks send ripples across a demo page, bending it and splitting its colours" width="100%">
 </picture>
 
 ### Shopping cart animation
