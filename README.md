@@ -94,7 +94,7 @@ Plants that fly into the shopping cart when you click them. JavaScript, no libra
 
 ### Here
 
-A free, private AI chat and text tools on the model built into Chrome. JavaScript, no libraries. [Live preview](https://vakhula.github.io/chrome-built-in-ai-apis-demo/) · [Code](https://github.com/VAKHULA/chrome-built-in-ai-apis-demo)
+A free, private AI chat and text tools on the model built into Chrome. TypeScript, no libraries. [Live preview](https://vakhula.github.io/chrome-built-in-ai-apis-demo/) · [Code](https://github.com/VAKHULA/chrome-built-in-ai-apis-demo)
 
 <picture>
   <img src="https://github.com/VAKHULA/chrome-built-in-ai-apis-demo/raw/main/here.webp" alt="The model answers with a table, the answer is saved, then a text is proofread and every correction is marked" width="100%">
